@@ -1,26 +1,58 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-navy: #1A1A1A;
+  --color-light: #F5F0E8;
+  --color-gold: #C9A84C;
+  --color-gold-light: #D4B85A;
+  --color-wine: #722F37;
+  --color-wine-light: #8B3A42;
+  --color-teal-dark: #1A1210;
+  --color-teal: #8B6F5E;
+  --color-near-black: #111111;
+  --color-light-muted: #B8AFA3;
+
+  --color-section-bg: var(--section-bg);
+  --color-section-text: var(--section-text);
+  --color-section-text-muted: var(--section-text-muted);
+  --color-section-card-bg: var(--section-card-bg);
+  --color-section-card-border: var(--section-card-border);
+  --color-section-heading: var(--section-heading);
+  --color-section-subtitle: var(--section-subtitle);
+  --color-section-input-bg: var(--section-input-bg);
+
+  --font-serif: var(--font-playfair);
+  --font-sans: var(--font-inter);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+[data-theme="dark"] {
+  --section-bg: #1A1A1A;
+  --section-text: #F5F0E8;
+  --section-text-muted: #B8AFA3;
+  --section-card-bg: #252525;
+  --section-card-border: rgba(245, 240, 232, 0.1);
+  --section-heading: #F5F0E8;
+  --section-subtitle: #C9A84C;
+  --section-input-bg: #252525;
+}
+
+[data-theme="light"] {
+  --section-bg: #F5F0E8;
+  --section-text: #1A1A1A;
+  --section-text-muted: #5A5248;
+  --section-card-bg: #EBE6DE;
+  --section-card-border: rgba(26, 26, 26, 0.1);
+  --section-heading: #1A1A1A;
+  --section-subtitle: #722F37;
+  --section-input-bg: #EBE6DE;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-navy);
+  color: var(--color-light);
+  font-family: var(--font-sans);
 }
