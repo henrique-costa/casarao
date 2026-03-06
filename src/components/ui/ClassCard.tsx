@@ -8,7 +8,7 @@ interface ClassCardProps {
 
 export function ClassCard({ item }: ClassCardProps) {
   return (
-    <article className="group overflow-hidden border border-section-card-border bg-section-card-bg">
+    <article className="group flex h-full flex-col overflow-hidden border border-section-card-border bg-section-card-bg">
       <div className="relative aspect-[3/2] overflow-hidden">
         <Image
           src={item.image}
@@ -25,11 +25,11 @@ export function ClassCard({ item }: ClassCardProps) {
           {item.level}
         </span>
       </div>
-      <div className="p-6">
+      <div className="flex flex-1 flex-col p-6">
         <h3 className="mb-2 font-serif text-xl font-semibold text-section-heading">
           {item.title}
         </h3>
-        <p className="mb-4 text-sm leading-relaxed text-section-text-muted">
+        <p className="mb-4 flex-1 text-sm leading-relaxed text-section-text-muted">
           {item.description}
         </p>
         <div className="mb-4 flex items-center gap-4 text-xs text-section-text-muted">

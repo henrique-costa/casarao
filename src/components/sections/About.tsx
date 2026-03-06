@@ -23,10 +23,6 @@ export function About() {
                 className="object-cover"
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
-              <div
-                className="absolute inset-0 bg-gradient-to-t to-transparent"
-                style={{ ["--tw-gradient-from" as string]: "var(--section-bg)", opacity: 0.6 }}
-              />
             </div>
           </ScrollReveal>
 

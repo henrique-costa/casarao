@@ -10,21 +10,29 @@ export function Events() {
     <section
       id={SECTION_IDS.events}
       aria-label="Próximos Eventos"
-      className="bg-section-bg py-24 lg:py-32"
+      className="relative py-24 lg:py-32"
+      style={{
+        backgroundImage: "url('/barrel.jpg')",
+        backgroundSize: "cover",
+        backgroundPosition: "center",
+        backgroundAttachment: "fixed",
+      }}
     >
-      <Container>
+      <div className="absolute inset-0 bg-black/65" />
+      <Container className="relative z-10">
         <ScrollReveal>
           <SectionHeading
             subtitle="Agenda"
             title="Próximos Eventos"
             description="Experiências únicas que combinam a apreciação de vinhos com a riqueza cultural do mundo das antiguidades."
+            onDark
           />
         </ScrollReveal>
 
         <div className="flex gap-6 overflow-x-auto pb-4 md:grid md:grid-cols-2 md:overflow-visible md:pb-0">
           {events.map((item, index) => (
             <ScrollReveal key={item.id} delay={index * 0.1}>
-              <EventCard item={item} />
+              <EventCard item={item} hideImageFade />
             </ScrollReveal>
           ))}
         </div>

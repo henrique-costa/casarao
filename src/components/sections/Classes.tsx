@@ -23,7 +23,7 @@ export function Classes() {
 
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {classes.map((item, index) => (
-            <ScrollReveal key={item.id} delay={index * 0.1}>
+            <ScrollReveal key={item.id} delay={index * 0.1} className="h-full">
               <ClassCard item={item} />
             </ScrollReveal>
           ))}
