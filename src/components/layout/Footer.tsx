@@ -43,7 +43,7 @@ export function Footer() {
         </div>
 
         <div className="mt-12 border-t border-light/10 pt-8 text-center text-xs text-light-muted">
-          <p>&copy; {new Date().getFullYear()} Antiquário. Todos os direitos reservados.</p>
+          <p>&copy; 2026 Antiquário. Todos os direitos reservados.</p>
         </div>
       </Container>
     </footer>
